@@ -2203,5 +2203,6 @@
   "app-update-ready": "A new update has been downloaded and is ready",
   "app-update-retry": "Try again",
   "app-update-running": "Active version",
-  "app-update-up-to-date": "The app is up to date"
+  "app-update-up-to-date": "The app is up to date",
+  "client-facility-and-destination-filters-exclusive": "It is possible to select only the client facility or only the destination."
 }
