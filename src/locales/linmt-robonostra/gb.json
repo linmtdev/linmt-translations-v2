@@ -220,7 +220,7 @@
   "robot-status-permitted": "Permitted",
   "robot-status-stopped": "Stopped",
   "robot-trashing-disabled": "Trashing packages is disabled",
-  "search-placeholder": "Search {{dataIndex}}",
+  "search-placeholder": "Search...",
   "session-status-canceled": "Canceled",
   "session-status-closed": "Closed",
   "session-status-denied": "Denied",
