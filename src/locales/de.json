@@ -140,7 +140,7 @@
   "article-writeoff": "Artikelabschreibung",
   "articles": "Artikel",
   "articles-and-groups-management": "Verwaltung von Artikeln und Artikelgruppen",
-  "articles-article-groups": "Artikel & Gruppen",
+  "articles-article-groups": "Artikel & Artikel Gruppen",
   "articles-can-not-be-scanned-on-document": "Für das Dokument '{{firstParam}}' können keine Artikel gescannt werden!\nDokumenten status - '{{secondParam}}'",
   "articles-cannot-be-removed": "Artikel können nicht gelöscht werden",
   "articles-supply": "Artikelbestände",
