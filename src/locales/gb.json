@@ -140,7 +140,7 @@
   "article-writeoff": "Articles write off",
   "articles": "Articles",
   "articles-and-groups-management": "Articles and article groups management",
-  "articles-article-groups": "Articles & Groups",
+  "articles-article-groups": "Articles & Article Groups",
   "articles-can-not-be-scanned-on-document": "For document '{{firstParam}}' article scan is not possible!\nDocument status - '{{secondParam}}'",
   "articles-cannot-be-removed": "Articles can't be removed",
   "articles-supply": "Articles stock",

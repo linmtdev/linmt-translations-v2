@@ -140,7 +140,7 @@
   "article-writeoff": "Rashod artikala",
   "articles": "Artikli",
   "articles-and-groups-management": "Upravljanje artiklima i grupama artikala",
-  "articles-article-groups": "Artikli i grupe",
+  "articles-article-groups": "Artikli i grupe artikala",
   "articles-can-not-be-scanned-on-document": "Dokumentu '{{firstParam}}' nije moguće skenirati artikle!\nStatus dokumenta - '{{secondParam}}'",
   "articles-cannot-be-removed": "Artikle se ne može brisati",
   "articles-supply": "Zalihe artikala",
