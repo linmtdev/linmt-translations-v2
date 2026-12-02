@@ -2205,5 +2205,6 @@
   "app-update-retry": "Pokušaj ponovno",
   "app-update-running": "Aktivna verzija",
   "app-update-up-to-date": "Aplikacija je ažurna",
-  "client-facility-and-destination-filters-exclusive": "Moguće je odabrati samo mjesto troška ili samo odredište"
+  "client-facility-and-destination-filters-exclusive": "Moguće je odabrati samo mjesto troška ili samo odredište",
+  "add-receipt-to-delivery-check": "Jeste li sigurni da želite dodati primku {{firstParam}} na otpremnicu {{secondParam}}?"
 }

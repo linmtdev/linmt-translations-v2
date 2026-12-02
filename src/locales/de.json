@@ -2205,5 +2205,6 @@
   "app-update-retry": "Erneut versuchen",
   "app-update-running": "Aktive Version",
   "app-update-up-to-date": "Die App ist auf dem neuesten Stand",
-  "client-facility-and-destination-filters-exclusive": "Es ist möglich, nur die Kostenstelle oder nur das Ziel auszuwählen"
+  "client-facility-and-destination-filters-exclusive": "Es ist möglich, nur die Kostenstelle oder nur das Ziel auszuwählen",
+  "add-receipt-to-delivery-check": "Sind Sie sicher, dass Sie den Wareneingang hinzufügen möchten {{firstParam}} auf Lieferschein {{secondParam}}?"
 }
