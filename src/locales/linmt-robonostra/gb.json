@@ -132,6 +132,8 @@
   "notifications-failed-to-clear-slot": "Failed to clear slot",
   "notifications-unexpected-error-clearing-slot": "Unexpected error while clearing slot",
   "notifications-event-log-download-ready": "Event log download ready! Downloading now...",
+  "notifications-success-logout": "Successfully logged out",
+  "notifications-failed-to-logout": "Failed to logout",
   "package-status-article-disabled": "Article disabled",
   "package-status-article-disabled-description": "Associated article is disabled and cannot be processed.",
   "package-status-article-dummy-barcode": "Article dummy barcode",

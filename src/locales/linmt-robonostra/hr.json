@@ -132,6 +132,8 @@
   "notifications-failed-to-clear-slot": "Greška pri čišćenju pozicije",
   "notifications-unexpected-error-clearing-slot": "Neočekivana greška pri čišćenju pozicije",
   "notifications-event-log-download-ready": "Event log preuzimanje spremno! Preuzimanje u tijeku...",
+  "notifications-success-logout": "Uspješno odjavljivanje",
+  "notifications-failed-to-logout": "Neuspješno odjavljivanje",
   "package-status-article-disabled": "Artikl onemogućen",
   "package-status-article-disabled-description": "Povezani artikl je onemogućen i ne može se obraditi.",
   "package-status-article-dummy-barcode": "Lažni barkod artikla",
