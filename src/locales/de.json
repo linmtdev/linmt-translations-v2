@@ -2206,5 +2206,8 @@
   "app-update-running": "Aktive Version",
   "app-update-up-to-date": "Die App ist auf dem neuesten Stand",
   "client-facility-and-destination-filters-exclusive": "Es ist möglich, nur die Kostenstelle oder nur das Ziel auszuwählen",
-  "add-receipt-to-delivery-check": "Sind Sie sicher, dass Sie den Wareneingang hinzufügen möchten {{firstParam}} auf Lieferschein {{secondParam}}?"
+  "add-receipt-to-delivery-check": "Sind Sie sicher, dass Sie den Wareneingang hinzufügen möchten {{firstParam}} auf Lieferschein {{secondParam}}?",
+  "next-product-classification": "Neue Klassifikation nach Produkt (KPD)",
+  "kpd-not-valid-on-issue-date": "KPD ist nicht gültig am Ausgabedatum",
+  "kpd-status": "KPD Status"
 }

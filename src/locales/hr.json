@@ -2206,5 +2206,8 @@
   "app-update-running": "Aktivna verzija",
   "app-update-up-to-date": "Aplikacija je ažurna",
   "client-facility-and-destination-filters-exclusive": "Moguće je odabrati samo mjesto troška ili samo odredište",
-  "add-receipt-to-delivery-check": "Jeste li sigurni da želite dodati primku {{firstParam}} na otpremnicu {{secondParam}}?"
+  "add-receipt-to-delivery-check": "Jeste li sigurni da želite dodati primku {{firstParam}} na otpremnicu {{secondParam}}?",
+  "next-product-classification": "Sljedeća klasifikacija po djelatnosti (KPD)",
+  "kpd-not-valid-on-issue-date": "KPD nije valjan na datum izdavanja",
+  "kpd-status": "Status KPD"
 }
