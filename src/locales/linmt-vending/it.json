@@ -1669,5 +1669,8 @@
   "year-can-only-be-current-or-previous": "L'anno può essere solo quello corrente o quello precedente",
   "year-cannot-be-changed": "L'anno non può essere modificato",
   "yes": "Sì",
-  "yes-caps": "SÌ"
+  "yes-caps": "SÌ",
+  "next-product-classification": "Classificazione delle attività (KPD)",
+  "kpd-not-valid-on-issue-date": "Il KPD non è valido alla data di emissione.",
+  "kpd-status": "Stato KPD"
 }

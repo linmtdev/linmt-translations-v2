@@ -1669,5 +1669,8 @@
   "year-can-only-be-current-or-previous": "Godina može biti samo trenutačna ili prethodna",
   "year-cannot-be-changed": "Godina se nemože mijenjati",
   "yes": "Da",
-  "yes-caps": "DA"
+  "yes-caps": "DA",
+  "next-product-classification": "Sljedeća klasifikacija po djelatnosti (KPD)",
+  "kpd-not-valid-on-issue-date": "KPD nije valjan na datum izdavanja",
+  "kpd-status": "Status KPD"
 }

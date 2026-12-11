@@ -1669,5 +1669,8 @@
   "year-can-only-be-current-or-previous": "The year can only be the current or the previous one",
   "year-cannot-be-changed": "Year cannot be changed",
   "yes": "Yes",
-  "yes-caps": "YES"
+  "yes-caps": "YES",
+  "next-product-classification": "Next product classification (KPD)",
+  "kpd-not-valid-on-issue-date": "KPD is not valid on issue date",
+  "kpd-status": "KPD status"
 }
